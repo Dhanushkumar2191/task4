@@ -1,0 +1,375 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-image: url("taj.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+ header{
+    width:90%;
+    margin:20px auto;
+    justify-content: space-between;
+    align-items: center;
+    border-radius:20px;
+    background:rgb(186, 186, 39);
+    display: flex;
+    padding: 15px 30px;
+    
+}
+.navi
+{
+    text-align: center;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    margin: 15px;
+    opacity: 100%;
+    text-decoration: solid;
+
+}
+nav a:hover{
+    color: red;
+
+    
+
+}
+.hero{
+    text-align: center;
+}
+
+
+.heroes {
+    padding: 80px 8%;
+    background: #0b0b0b;
+}
+.about{
+    text-align: center;
+}
+.about-text{
+    margin: 1cm;
+}
+
+.section-title {
+    text-align: center;
+    color: #ffffff;
+    font-size: 40px;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #e50914;
+    margin: 15px auto;
+}
+
+
+.card-container {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+
+}
+
+
+.card {
+
+    background: #151515;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+
+}
+
+
+.card:hover {
+
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px rgba(229,9,20,0.4);
+
+}
+
+
+.card img {
+
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+
+}
+
+
+.card h3 {
+
+    color: #ffffff;
+    font-size: 24px;
+    padding: 20px 20px 10px;
+
+}
+
+
+.card p {
+
+    color: #bbbbbb;
+    padding: 0 20px 25px;
+    line-height: 1.6;
+
+}
+
+
+
+
+
+.movies {
+
+    padding: 80px 8%;
+    background: #111;
+
+}
+
+
+.movie-grid {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 35px;
+
+}
+
+
+.movie-card {
+
+    background:#181818;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.4s;
+
+}
+
+
+.movie-card:hover {
+
+    transform:scale(1.05);
+
+}
+
+
+.movie-card img {
+
+    width:100%;
+    height:380px;
+    object-fit:cover;
+
+}
+
+
+.movie-card h3 {
+
+    color:white;
+    font-size:24px;
+    padding:20px 20px 5px;
+
+}
+
+
+.movie-card span {
+
+    display:block;
+    color:#e50914;
+    padding:0 20px 25px;
+    font-weight:600;
+
+}
+
+
+
+
+.gallery {
+
+    padding:80px 8%;
+    background:#0b0b0b;
+
+}
+
+
+.gallery-grid {
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+
+}
+
+
+.gallery-grid img {
+
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.4s;
+
+}
+
+
+.gallery-grid img:hover {
+
+    transform:scale(1.08);
+    filter:brightness(1.2);
+
+}
+
+
+
+
+
+.timeline {
+
+    padding:80px 8%;
+    background:#111;
+
+}
+
+
+.timeline-box {
+
+    max-width:900px;
+    margin:auto;
+    position:relative;
+
+}
+
+
+.timeline-box::before {
+
+    content:"";
+    position:absolute;
+    width:4px;
+    height:100%;
+    background:#e50914;
+    left:50%;
+    transform:translateX(-50%);
+
+}
+
+
+.event {
+
+    width:45%;
+    background:#181818;
+    padding:25px;
+    border-radius:15px;
+    margin:40px 0;
+    position:relative;
+
+}
+
+
+.event:nth-child(odd){
+
+    left:0;
+
+}
+
+
+.event:nth-child(even){
+
+    left:55%;
+
+}
+
+
+.event::before {
+
+    content:"";
+    position:absolute;
+    top:35px;
+    width:18px;
+    height:18px;
+    background:#e50914;
+    border-radius:50%;
+
+}
+
+
+.event:nth-child(odd)::before {
+
+    right:-49px;
+
+}
+
+
+.event:nth-child(even)::before {
+
+    left:-49px;
+
+}
+
+
+.event h3 {
+
+    color:#e50914;
+    font-size:28px;
+    margin-bottom:10px;
+
+}
+
+
+.event p {
+
+    color:#ccc;
+    line-height:1.6;
+
+}
+.social{
+    text-align: center;
+    color: white;
+}
+.contact{
+    text-align: center;
+    color: white;
+}
+
+.news-card{
+    text-align: center;
+    color: white;
+}
+.her{
+    background-image: url("taj1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity:100%;
+}
+#ss{
+    text-align: center;
+    color: white;
+    opacity: 100%;
+}
+#content{
+    text-align: center;
+    color: white;
+}
+
+.f{
+    background-color: #0b0b0b;
+   
+}
+.ff{
+    background-color: #0b0b0b;
+}
+#pp{
+    text-decoration: wavy;
+    color: #ffffff;
+}
+.btn{
+    color: #ffffff;
+    background-color:black ;
+}
